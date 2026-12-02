@@ -1,0 +1,258 @@
+{
+ "id": "goethe-a2",
+ "title": "Goethe-Zertifikat A2 – Lesen & Schreiben",
+ "pill": "A2",
+ "desc": "نموذج امتحان Goethe A2: قراءة وكتابة (من غير استماع مؤقتًا).",
+ "hint": "قسم الاستماع مش موجود مؤقتًا لحد ما المقاطع الصوتية توصل. أسئلة الكتابة (٢١-٢٢) بيصححها المدرس.",
+ "levels": [
+  [
+   11,
+   "A2.1"
+  ],
+  [
+   16,
+   "A2.2"
+  ],
+  [
+   null,
+   "B1.1"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "text": "Pro Hund ist eine Organisation,",
+   "options": [
+    "bei der professionelle Dogsitter arbeiten.",
+    "die Hundebesitzer und Hundeliebhaber zusammen bringt.",
+    "die Personen hilft, einen Hund zu kaufen."
+   ],
+   "type": "mc",
+   "passage": "Lesen – Teil 1: Lesen Sie den Artikel und wählen Sie a, b oder c.<br><br><b>Der Hund – der beste Freund des Menschen</b><br><br>Der Hund ist der beste Freund des Menschen, finden viele, aber leider kann nicht jeder einen Hund haben. Manche Vermieter wollen keine Tiere in ihren Wohnungen und viele Personen haben einfach keine Zeit, sich einen Hund zu halten oder genügend mit ihm spazieren zu gehen, weil sie den ganzen Tag arbeiten. Einige alte Leute haben hingegen das geliebte Haustier, sind aber nicht mehr so fit, dass sie ausreichend mit dem Hund rausgehen könnten.<br><br>Unsere Organisation Pro Hund bietet hier eine Lösung an: Bei Pro Hund können sich Personen melden, die keine Zeit und/oder Lust haben, mit ihrem Hund Gassi zu gehen. Sie geben uns ihre Daten (Name, Adresse, etc.) und ein Foto des Hundes. Hundeliebhaber, die keinen Hund haben können, können sich auch bei dieser Organisation registrieren. Sie geben an, wann sie Zeit hätten, mit einem Hund spazieren zu gehen und welcher Hund sie interessieren würde. So „leihen\" sie sich sozusagen das Tier für einen Spaziergang aus und werden vielleicht mit der Zeit zu seinem persönlichen Dogsitter. Und vielleicht schließen ja auch irgendwann Hundebesitzer und Dogsitter Freundschaft!?<br><br>Pro Hund bietet aber noch mehr. Unsere Tierärzte sind für Ihre geliebten Vierbeiner von Montag bis Freitag von 8 Uhr bis 18 Uhr (mit einer Mittagspause von 12 bis 13 Uhr) da. Am Wochenende findet jeden Sonntag unsere Wanderung „Qualmende Socke\" statt: Sie und Ihr Hund können mit uns die Umgebung und schöne Wanderwege entdecken oder, wenn Sie keine Zeit haben, können Sie Ihren Hund bei uns abgeben und er kommt mit uns mit. Unsere neusten Innovationen: die Pro Hund-Bar und der Pro Hund-Park. Hier dürfen Ihre Hunde frei in unserem Park und unserem Café herumlaufen, während Sie die Sonne oder etwas zu trinken mit anderen Hundeliebhabern genießen."
+  },
+  {
+   "n": 2,
+   "text": "Personen, die keinen Hund haben...",
+   "options": [
+    "können sich bei Pro Hund einen Hund von einer Person ausleihen, die keine Zeit hat mit dem Hund spazieren zu gehen.",
+    "können sich bei Pro Hund einen Hund aussuchen, den sie kaufen wollen.",
+    "können bei Pro Hund Freunde finden, die Hunde haben."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 3,
+   "text": "Die Tierärzte von Pro Hund...",
+   "options": [
+    "arbeiten von Montag bis Freitag.",
+    "machen keine Mittagspause.",
+    "sind Tiermedizinstudenten."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 4,
+   "text": "Die „Qualmende Socke“...",
+   "options": [
+    "ist ein Wanderverein nur für Leute mit Hunden.",
+    "ist eine Wandergruppe, die auch Hunde von anderen Leuten mitnimmt, wenn diese keine Zeit haben.",
+    "ist eine neu gegründete Wandergruppe."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 5,
+   "text": "Der Pro Hund-Park...",
+   "options": [
+    "ist ein großer Park nur für Hunde.",
+    "ist ein Park, in dem Hunde nicht an der Leine gehen müssen.",
+    "ist ein Treffpunkt für Hundebesitzer."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 6,
+   "text": "Sie wollen einen Sattel für Ihr Pferd kaufen.",
+   "options": [
+    "Halle 1",
+    "Halle 2",
+    "andere Halle"
+   ],
+   "type": "mc",
+   "passage": "Lesen – Teil 2: Sie lesen die Informationstafel in einem Kaufhaus. In welche Halle gehen Sie?<br><br><b>Messe „Sport und mehr“</b><br><b>Halle 4</b> – Kassen, Shop, Garderobe, Schließfächer, Anmeldung Marathon und Laufwettkämpfe, Laufkleidung<br><b>Halle 3</b> – Café, Bar, Ballsportarten, Volleyballfeld, Ministadion (Fußballfeld), Fundbüro, Notarzt, Leinwand für Liveübertragungen<br><b>Halle 2</b> – Restaurant, Kinder und Sport, Reitsport, Golf, Anmeldung 10 Km-Läufe; Kino<br><b>Halle 1</b> – Seniorensport, Outdoor-Abteilung, Campingabteilung, Reisebüro, DVDs und Reiseliteratur"
+  },
+  {
+   "n": 7,
+   "text": "Sie haben Ihr Portemonnaie verloren.",
+   "options": [
+    "Halle 1",
+    "andere Halle",
+    "Halle 3"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 8,
+   "text": "Sie haben großen Hunger und möchten mit Ihren Freunden essen gehen.",
+   "options": [
+    "andere Halle",
+    "Halle 4",
+    "Halle 3"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 9,
+   "text": "Sie möchten sich für einen 5-Km-Lauf anmelden.",
+   "options": [
+    "Halle 4",
+    "Halle 2",
+    "andere Halle"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 10,
+   "text": "Sie möchten den Dokumentarfilm über die Geschichte des Basketballs sehen, der um 16 Uhr beginnen soll.",
+   "options": [
+    "Halle 2",
+    "Halle 1",
+    "andere Halle"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 11,
+   "text": "Warum macht Miriam keinen Sprachkurs in London?",
+   "options": [
+    "Die Kurse waren zu teuer.",
+    "Sie mag London nicht.",
+    "Die Übernachtungsmöglichkeiten waren zu teuer."
+   ],
+   "type": "mc",
+   "passage": "Lesen – Teil 3: Lesen Sie die E-Mail und wählen Sie a, b oder c.<br><br>Hallo Paul,<br>wie geht‘s? Wie war dein Urlaub? Du warst doch in Portugal, oder? Hat es dir gefallen?<br><br>Wie du dich sicher erinnern kannst, bin ich jetzt schon seit zwei Wochen in England, das heißt die Hälfte meiner Sprachferien sind schon vorbei. Das finde ich sehr schade, da ich mich hier wirklich wohl fühle. Ich weiß nicht, ob ich dir erzählt hatte, dass ich letztendlich einen Kurs in Brighton gefunden habe. Eigentlich wollte ich ja immer nach London, aber ich habe einfach keine günstige Unterkunft gefunden. Hotelzimmer aber auch kleine Wohnungen sind in London einfach unglaublich teuer.<br><br>In Brighton habe ich dann eine wirklich nette Sprachschule gefunden, die auch eine kleine Herberge mit günstigen Zimmern für ihre Schüler anbietet oder man kann auch für die Dauer des Kurses in einer englischen Familie leben. Ich habe mich für das Zweite entschieden und hatte echt Glück. Ich lebe bei einem alten Ehepaar, das total nett ist: James und Elisabeth.<br><br>Am Anfang war es natürlich schwierig wegen der Sprache. Natürlich kann ich Englisch schon ganz gut, aber an den ersten Abenden war ich echt müde und der Kopf hat mir gebrummt. Jetzt habe ich mich ein wenig an die neue Sprache gewöhnt. Mit James gehe ich abends oft spazieren. Er interessiert sich sehr für Geschichte und Philosophie und erzählt mir viele Sachen aus der englischen Geschichte.<br><br>Elisabeth liebt Kunstausstellungen und Museen. Deswegen sind wir auch letztes Wochenende zu zweit nach London gefahren und waren den ganzen Tag in den Museen. Wirklich toll!<br><br>Der Sprachkurs macht auch wirklich Spaß. Wir sind zwölf Personen aus unterschiedlichsten Ländern. In meinem Kurs ist keine Deutsche, nur ein paar Spanier, ein Franzose, eine Griechin, ein Marokkaner, ein Pole und ein paar Italiener und eine Chinesin. Ich verstehe mich mit allen relativ gut. Es ist wirklich eine nette Gruppe und abends gehen wir auch oft zusammen aus.<br><br>Am Ende des Kurses will ich auch die B2-Prüfung versuchen. Davor habe ich ein bisschen Angst. Ich bräuchte das Zertifikat, weil ich doch zu Hause Stadtführungen auch in Englisch machen möchte. Aber na ja, jetzt werde ich erstmal noch ein bisschen meinen Urlaub genießen.<br><br>Liebe Grüße und bis bald,<br>Miriam"
+  },
+  {
+   "n": 12,
+   "text": "Wo wohnt Miriam in Brighton?",
+   "options": [
+    "In einem Hotelzimmer.",
+    "Bei einer englischen Familie.",
+    "In der Herberge der Sprachschule."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 13,
+   "text": "Was ist Miriam an den ersten Abenden passiert?",
+   "options": [
+    "Sie war müde, weil sie den ganzen Tag Englisch gesprochen hatte.",
+    "Sie hatte immer Kopfschmerzen.",
+    "Sie war krank."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 14,
+   "text": "Mit wem war Miriam in London?",
+   "options": [
+    "Mit Elisabeth.",
+    "Allein.",
+    "Mit James und Elisabeth."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 15,
+   "text": "Was sagt Miriam am Ende der E-Mail?",
+   "options": [
+    "Dass sie denkt, dass sie die B2-Prüfung nicht schafft.",
+    "Dass sie jetzt erstmal in den Urlaub fahren möchte.",
+    "Dass sie, wenn sie zurück nach Hause kommt, als Stadtführerin in Englisch arbeiten will."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 16,
+   "text": "Karin möchte mit ihrer Familie auf dem Land Ferien machen. Sie möchte eine Ferienwohnung mieten, hat aber keine Lust zu kochen.",
+   "options": [
+    "A – Traumschiff",
+    "B – Sun-Resort",
+    "C – Sommercamp",
+    "D – Seniorenreisen",
+    "E – Ferien auf dem Bauernhof",
+    "F – Biobauernhof",
+    "X – keine Anzeige passt"
+   ],
+   "type": "mc",
+   "passage": "Lesen – Teil 4: Sechs Personen suchen im Internet nach Lokalen. Welche Anzeige passt zu welcher Person?<br><br><b>A – Traumschiff:</b> Mit unseren Traumschiffen können Sie wunderschöne Kreuzfahrten durchs Mittelmeer machen. Eine Woche Sonne, Meer und blauer Himmel und natürlich die schönsten Städte. Unsere Fahrt beginnt in Barcelona, dann fahren wir zu den Balearen, dann geht es weiter nach Catania, Neapel und Genua. Genießen Sie das Mittelmeer mit uns!<br><br><b>B – Sun-Resort:</b> In unserem Ferienclubdorf „Sun-Resort\" wird für Sie bestens gesorgt! Sie müssen nichts machen und können sich perfekt erholen. Kleine Appartements für zwei, vier oder sechs Personen, Vollpension in unserem Restaurant, Schwimmbad und Animationsprogramm. Den „Sun-Resort\" finden Sie auf Malta, in Marokko, in Südfrankreich, an Italiens Adriaküste und auf Kreta.<br><br><b>C – Sommercamp:</b> Für alle Kinder und Jugendlichen öffnet auch diesen Juli und August wieder unser zweiwöchiges Sommercamp in Garmisch-Partenkirchen. Wir bieten Gruppen von 6 bis 10 Jahren und 11 bis 14 Jahren ein Freizeit- und Sportprogramm: klettern, wandern, Mountainbike fahren, schwimmen. Außerdem werden wir auch einen Tag nach München fahren und das Deutsche Museum erkunden.<br><br><b>D – Seniorenreisen:</b> Dieses Jahr bieten wir auch wieder unsere Gruppenreisen für Senioren an: Im März fahren wir nach Sizilien, im April in die Türkei, im Mai nach Polen und im Juni nach Norwegen. Unsere Reisen dauern jeweils zehn Tage. Wir bieten Ihnen ein ausführliches Kulturprogramm mit gut ausgebildeten Reiseführern. Buchen Sie jetzt Ihre Reise bei uns.<br><br><b>E – Ferien auf dem Bauernhof:</b> Unsere entspannenden Ferien für Groß und Klein: Bei uns können die Kinder Spaß auf dem Bauernhof haben, bei kleinen Arbeiten helfen, Reitunterricht nehmen, während die Eltern entspannen, gärtnern und beim Melken der Kühe helfen. Idylle auf dem Land. Planen Sie Ihre Ferien bei uns!<br><br><b>F – Biobauernhof:</b> Frei laufende Tiere? Gemüse und Obst ohne Pestizide? Kommen Sie auf unseren Biobauernhof. Wir haben vier Ferienhäuser für 4 bis 6 Personen. In unserem Restaurant essen Sie nur Produkte aus unserer eigenen Produktion. Verbringen Sie unsere Ferien bei uns."
+  },
+  {
+   "n": 17,
+   "text": "Martin war noch nie in Südeuropa. Er möchte auf seiner Reise gerne mehrere südeuropäische Länder kennen lernen.",
+   "options": [
+    "A – Traumschiff",
+    "B – Sun-Resort",
+    "C – Sommercamp",
+    "D – Seniorenreisen",
+    "E – Ferien auf dem Bauernhof",
+    "F – Biobauernhof",
+    "X – keine Anzeige passt"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 18,
+   "text": "Familie Müller möchte mit ihren Kindern Urlaub machen. Die Kinder lieben Tiere, vor allem Pferde.",
+   "options": [
+    "A – Traumschiff",
+    "B – Sun-Resort",
+    "C – Sommercamp",
+    "D – Seniorenreisen",
+    "E – Ferien auf dem Bauernhof",
+    "F – Biobauernhof",
+    "X – keine Anzeige passt"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 19,
+   "text": "Mareike möchte gerne eine Kulturreise durch Marokko machen.",
+   "options": [
+    "A – Traumschiff",
+    "B – Sun-Resort",
+    "C – Sommercamp",
+    "D – Seniorenreisen",
+    "E – Ferien auf dem Bauernhof",
+    "F – Biobauernhof",
+    "X – keine Anzeige passt"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 20,
+   "text": "Die Kinder von Familie Augusten (8 und 10 Jahre alt) möchten ohne ihre Eltern Urlaub machen.",
+   "options": [
+    "A – Traumschiff",
+    "B – Sun-Resort",
+    "C – Sommercamp",
+    "D – Seniorenreisen",
+    "E – Ferien auf dem Bauernhof",
+    "F – Biobauernhof",
+    "X – keine Anzeige passt"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 21,
+   "text": "Schreiben – Teil 1: Sie sind zu Hause und wollen Ihre Freundin Katja heute Abend zum Kino einladen. Schreiben Sie zu allen drei Punkten (20–30 Wörter): ● Laden Sie Katja ein. ● Sagen Sie, wann und wohin Sie gehen möchten. ● Schreiben Sie, wer noch mitkommt.",
+   "type": "text",
+   "passage": "Schreiben – Teil 1: اكتب رسالة قصيرة (20-30 كلمة) والمدرس هيصححها."
+  },
+  {
+   "n": 22,
+   "text": "Schreiben – Teil 2: Sie möchten im August einen Deutschkurs an einem Goethe-Institut in Deutschland machen. Schreiben Sie eine E-Mail zu allen drei Punkten (30–40 Wörter): ● in welcher Stadt und wann. ● Ihr Niveau. ● Fragen Sie nach Übernachtungsmöglichkeiten.",
+   "type": "text"
+  }
+ ]
+}

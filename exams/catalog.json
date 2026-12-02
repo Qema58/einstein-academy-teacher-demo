@@ -1,0 +1,46 @@
+{
+ "brand": "أكاديمية اينشتاين",
+ "tagline": "منصة الامتحانات الإلكترونية",
+ "exams": [
+  {
+   "id": "start-deutsch-a1",
+   "title": "Goethe-Zertifikat A1 – Start Deutsch 1",
+   "desc": "نموذج امتحان Goethe A1: استماع وقراءة وكتابة",
+   "meta": "33 سؤال · استماع بالصوت · النتيجة فورًا",
+   "level": "A1",
+   "available": true
+  },
+  {
+   "id": "goethe-a2",
+   "title": "Goethe-Zertifikat A2 – Lesen & Schreiben",
+   "desc": "نموذج امتحان Goethe A2: قراءة وكتابة",
+   "meta": "22 سؤال · النتيجة فورًا",
+   "level": "A2",
+   "available": true
+  },
+  {
+   "id": "pluspunkt-a2",
+   "title": "Einstufungstest Pluspunkt Deutsch A2",
+   "desc": "اختبار تحديد مستوى اللغة الألمانية A2",
+   "meta": "40 سؤال · تصحيح تلقائي · النتيجة فورًا",
+   "level": "A2",
+   "available": true
+  },
+  {
+   "id": "pluspunkt-b1",
+   "title": "Einstufungstest Pluspunkt Deutsch B1",
+   "desc": "اختبار تحديد مستوى اللغة الألمانية B1",
+   "meta": "40 سؤال · تصحيح تلقائي · النتيجة فورًا",
+   "available": true,
+   "level": "B1"
+  },
+  {
+   "id": "a1-reading-grammar",
+   "title": "Deutsch A1 – Lesen & Grammatik",
+   "desc": "امتحان Deutsch A1: قراءة وقواعد",
+   "meta": "84 سؤال · 56 تصحيح تلقائي · النتيجة فورًا",
+   "level": "A1",
+   "available": true
+  }
+ ]
+}

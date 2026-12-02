@@ -1,0 +1,491 @@
+{
+ "id": "pluspunkt-a2",
+ "title": "Einstufungstest Pluspunkt Deutsch A2",
+ "pill": "Einstufungstest A2",
+ "desc": "اختبار تحديد مستوى اللغة الألمانية A2. اكتب اسمك وكود الدخول لبدء الامتحان. الكود يُستخدم مرة واحدة فقط.",
+ "hint": "40 سؤالًا · التصحيح تلقائي · النتيجة والمستوى يظهران فور التسليم",
+ "levels": [
+  [
+   18,
+   "A2.1"
+  ],
+  [
+   32,
+   "A2.2"
+  ],
+  [
+   null,
+   "B1.1"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "passage": null,
+   "text": "Lin findet das Internet praktisch, weil …",
+   "options": [
+    "es dort viele Deutschübungen gibt.",
+    "viele Deutschübungen es dort gibt.",
+    "es gibt dort viele Deutschübungen.",
+    "viele Deutschübungen dort gibt es."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 2,
+   "passage": null,
+   "text": "Lin braucht ein Handy, weil sie immer ___.",
+   "options": [
+    "erreichbar muss sein",
+    "muss erreichbar sein",
+    "erreichbar sein muss",
+    "muss sein erreichbar"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 3,
+   "passage": null,
+   "text": "Robert findet es nicht gut, ___ Kinder oft sehr viel fernsehen.",
+   "options": [
+    "weil",
+    "aber",
+    "denn",
+    "dass"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 4,
+   "passage": "Julia: Wollen wir heute fernsehen?\nMartin: Ja, gern. Um 20.15 Uhr kommt ein Krimi. Wollen wir den sehen?\nJulia: Hm, Krimis sehe ich nicht so gern. Ich glaube, dass es auch ein Quiz gibt.\nMartin: Quizsendungen finde ich langweilig. Ich schaue mal ins Fernsehprogramm. Es gibt noch einen Tierfilm.\nJulia: Oder wollen wir nicht lieber etwas trinken gehen? Um die Ecke hat ein neues Café aufgemacht.\nMartin: Ja, gute Idee. Das ist viel besser.",
+   "text": "Julia und Martin sehen gar nicht gern fern.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 5,
+   "passage": "Julia: Wollen wir heute fernsehen?\nMartin: Ja, gern. Um 20.15 Uhr kommt ein Krimi. Wollen wir den sehen?\nJulia: Hm, Krimis sehe ich nicht so gern. Ich glaube, dass es auch ein Quiz gibt.\nMartin: Quizsendungen finde ich langweilig. Ich schaue mal ins Fernsehprogramm. Es gibt noch einen Tierfilm.\nJulia: Oder wollen wir nicht lieber etwas trinken gehen? Um die Ecke hat ein neues Café aufgemacht.\nMartin: Ja, gute Idee. Das ist viel besser.",
+   "text": "Julia und Martin wollen heute Abend doch nicht zu Hause bleiben.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 6,
+   "passage": null,
+   "text": "Warum warst du gestern nicht ___ Schule?",
+   "options": [
+    "in die",
+    "auf die",
+    "in der",
+    "zu"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 7,
+   "passage": null,
+   "text": "___ Tisch ist ein Teppich.",
+   "options": [
+    "Unter den",
+    "Unter dem",
+    "Unter die",
+    "Unter der"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 8,
+   "passage": null,
+   "text": "Sarah: Hast du keinen Hunger?\nCarlo: ____",
+   "options": [
+    "Ja, ich möchte etwas essen.",
+    "Nein, ich habe nichts gegessen.",
+    "Doch, ich möchte etwas essen.",
+    "Nein, ich möchte etwas essen."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 9,
+   "passage": null,
+   "text": "Wenn ich Hunger habe, ____.",
+   "options": [
+    "ich gehe ins Restaurant",
+    "ich ins Restaurant gehe",
+    "ins Restaurant gehe ich",
+    "gehe ich ins Restaurant"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 10,
+   "passage": null,
+   "text": "Ich ___ gestern nicht schwimmen gehen. Ich hatte einfach überhaupt keine Lust.",
+   "options": [
+    "konnte",
+    "wollte",
+    "musste",
+    "durfte"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 11,
+   "passage": "Ich war vier Jahre in der Grundschule. Weil ich gute Noten hatte, bin ich mit zehn Jahren auf das Gymnasium gekommen. Dort hatte ich am Anfang nicht so gute Noten und deshalb haben meine Eltern Nachhilfeunterricht für mich bezahlt. Heute sind meine Noten sehr gut, ich habe keine Probleme mehr. Wenn ich ein gutes Abitur mache, kann ich vielleicht Medizin studieren. Ich möchte dann gern einen Studienplatz weit weg von zu Hause.",
+   "text": "Sina hatte am Anfang auf dem Gymnasium Probleme.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 12,
+   "passage": "Ich war vier Jahre in der Grundschule. Weil ich gute Noten hatte, bin ich mit zehn Jahren auf das Gymnasium gekommen. Dort hatte ich am Anfang nicht so gute Noten und deshalb haben meine Eltern Nachhilfeunterricht für mich bezahlt. Heute sind meine Noten sehr gut, ich habe keine Probleme mehr. Wenn ich ein gutes Abitur mache, kann ich vielleicht Medizin studieren. Ich möchte dann gern einen Studienplatz weit weg von zu Hause.",
+   "text": "Sina hat schon einen Studienplatz in einer anderen Stadt.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 13,
+   "passage": null,
+   "text": "Alles richtig! Ich habe den Test ___.",
+   "options": [
+    "gesucht",
+    "bestanden",
+    "besucht",
+    "gestanden"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 14,
+   "passage": null,
+   "text": "Kannst du mir sagen, …",
+   "options": [
+    "was gibt es heute zum Mittagessen?",
+    "was zum Mittagessen gibt es heute?",
+    "was es gibt heute zum Mittagessen?",
+    "was es heute zum Mittagessen gibt?"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 15,
+   "passage": null,
+   "text": "Mein Sohn möchte Pilot ___.",
+   "options": [
+    "werden",
+    "arbeiten",
+    "bekommen",
+    "haben"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 16,
+   "passage": null,
+   "text": "Ich freue ___, weil ich eine schöne Wohnung gefunden habe.",
+   "options": [
+    "sich",
+    "–",
+    "mir",
+    "mich"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 17,
+   "passage": null,
+   "text": "Paul schenkt ___ Vater ein Buch.",
+   "options": [
+    "sein",
+    "seinem",
+    "seinen",
+    "seine"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 18,
+   "passage": null,
+   "text": "Sie trägt ein ___ Kleid.",
+   "options": [
+    "weißen",
+    "weißes",
+    "weiße",
+    "weißer"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 19,
+   "passage": null,
+   "text": "Wir treffen uns am ___ Dezember.",
+   "options": [
+    "erstem",
+    "erster",
+    "ersten",
+    "erste"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 20,
+   "passage": null,
+   "text": "Herzlichen ___ zum Geburtstag!",
+   "options": [
+    "Prosit",
+    "Grüße",
+    "Glück",
+    "Glückwunsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 21,
+   "passage": null,
+   "text": "Ich interessiere mich ___ den Computerkurs.",
+   "options": [
+    "auf",
+    "zu",
+    "für",
+    "über"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 22,
+   "passage": null,
+   "text": "Er macht einen Computerkurs, damit ___.",
+   "options": [
+    "er hat bessere Berufschancen",
+    "bessere Berufschancen er hat",
+    "bessere Berufschancen hat er",
+    "er bessere Berufschancen hat"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 23,
+   "passage": null,
+   "text": "Robert wartet ___ den Zug.",
+   "options": [
+    "auf",
+    "an",
+    "für",
+    "von"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 24,
+   "passage": null,
+   "text": "Er ärgert sich ___ seinen Chef.",
+   "options": [
+    "an",
+    "auf",
+    "um",
+    "über"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 25,
+   "passage": null,
+   "text": "Frau Münch ___ ihrem Kind eine Spritze geben.",
+   "options": [
+    "lassen",
+    "lässt",
+    "lass",
+    "lasst"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 26,
+   "passage": null,
+   "text": "Der Arzt hat mir ein Medikament gegen Kopfschmerzen ___.",
+   "options": [
+    "genommen",
+    "untersucht",
+    "überwiesen",
+    "verschrieben"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 27,
+   "passage": null,
+   "text": "Ich würde gern wissen, ___ die Stelle noch frei ist.",
+   "options": [
+    "dass",
+    "ob",
+    "wenn",
+    "weil"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 28,
+   "passage": null,
+   "text": "Herr Seitz macht seine Arbeit immer sehr gut. Er ist ___.",
+   "options": [
+    "ehrlich",
+    "ungeduldig",
+    "fröhlich",
+    "zuverlässig"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 29,
+   "passage": null,
+   "text": "Kennen Sie hier ein Restaurant, ___ auch am Sonntagmittag geöffnet hat?",
+   "options": [
+    "den",
+    "der",
+    "die",
+    "das"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 30,
+   "passage": null,
+   "text": "Im Zug:\nPerson 1: Entschuldigung, ich glaube, Sie sitzen auf meinem Platz.\nPerson 2: ___",
+   "options": [
+    "Gern geschehen.",
+    "Oh, das tut mir leid.",
+    "Das macht nichts.",
+    "Einverstanden."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 31,
+   "passage": null,
+   "text": "Wie heißt die Maschine, mit ___ man Wäsche waschen kann?",
+   "options": [
+    "die",
+    "das",
+    "der",
+    "dem"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 32,
+   "passage": null,
+   "text": "Das sind die Freunde, zu ___ ich oft fahre.",
+   "options": [
+    "denen",
+    "die",
+    "den",
+    "dem"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 33,
+   "passage": null,
+   "text": "Ich möchte Mitglied in einem Verein ___.",
+   "options": [
+    "machen",
+    "teilnehmen",
+    "haben",
+    "werden"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 34,
+   "passage": "In Deutschland gibt es über eine halbe Million Vereine, in denen viele Millionen Menschen aktiv sind. In Vereinen kann man leicht neue Menschen kennenlernen, Vereine sind Orte für Begegnung, Austausch und Kontakt. Fast jeder zweite Mensch in Deutschland ist Mitglied in einem Verein, oft sogar in mehreren Vereinen. Besonders wichtig sind die Sportvereine. Neben den Sportvereinen sind vor allem Vereine, die im sozialen Bereich arbeiten, besonders wichtig. Dort engagieren sich die Mitglieder für Menschen in schwierigen Situationen. Wenn man Mitglied in einem Verein werden will, muss man sich anmelden und monatlich einen Mitgliedsbeitrag bezahlen. Die Mitgliedsbeiträge sind unterschiedlich hoch, es gibt auch Vereine mit kostenloser Mitgliedschaft.",
+   "text": "Fast jeder zweite Mensch in Deutschland ist in einem Sportverein.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 35,
+   "passage": "In Deutschland gibt es über eine halbe Million Vereine, in denen viele Millionen Menschen aktiv sind. In Vereinen kann man leicht neue Menschen kennenlernen, Vereine sind Orte für Begegnung, Austausch und Kontakt. Fast jeder zweite Mensch in Deutschland ist Mitglied in einem Verein, oft sogar in mehreren Vereinen. Besonders wichtig sind die Sportvereine. Neben den Sportvereinen sind vor allem Vereine, die im sozialen Bereich arbeiten, besonders wichtig. Dort engagieren sich die Mitglieder für Menschen in schwierigen Situationen. Wenn man Mitglied in einem Verein werden will, muss man sich anmelden und monatlich einen Mitgliedsbeitrag bezahlen. Die Mitgliedsbeiträge sind unterschiedlich hoch, es gibt auch Vereine mit kostenloser Mitgliedschaft.",
+   "text": "Mitglieder in einem Verein müssen nur selten einen Mitgliedsbeitrag zahlen.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 36,
+   "passage": null,
+   "text": "Am Telefon:\nPerson 1: Guten Tag, könnte ich bitte Frau Schlüter sprechen?\nPerson 2: Tut mir leid. Sie sind falsch ___.",
+   "options": [
+    "gewählt",
+    "verbinden",
+    "verwählt",
+    "verbunden"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 37,
+   "passage": null,
+   "text": "Wie heißt das Geld, das der Kunde auf der Bank hat?",
+   "options": [
+    "Konto",
+    "Guthaben",
+    "Gehalt",
+    "Zinsen"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 38,
+   "passage": null,
+   "text": "Ich möchte 100 Euro von meinem Konto ___.",
+   "options": [
+    "ausziehen",
+    "ausleihen",
+    "abnehmen",
+    "abheben"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 39,
+   "passage": null,
+   "text": "Tanja: ___ sprichst du nur mit guten Freunden?\nUrs: Über meine Probleme.",
+   "options": [
+    "Über wen",
+    "Was",
+    "Darüber",
+    "Worüber"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 40,
+   "passage": null,
+   "text": "Claire: Du wolltest mir heute doch das Buch mitbringen.\nOlga: Oh, Entschuldigung, ich habe nicht ___ gedacht.",
+   "options": [
+    "darüber",
+    "darum",
+    "daran",
+    "darauf"
+   ],
+   "type": "mc"
+  }
+ ]
+}

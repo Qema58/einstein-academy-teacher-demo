@@ -1,0 +1,339 @@
+{
+ "id": "start-deutsch-a1",
+ "title": "Goethe-Zertifikat A1 – Start Deutsch 1",
+ "pill": "A1",
+ "desc": "نموذج امتحان Goethe A1 كامل: استماع (بالصوت) وقراءة وكتابة.",
+ "hint": "أسئلة الكتابة (٢٩-٣٣) بيصححها المدرس. سؤالين استماع ناقصين مؤقتًا لحد ما مقاطعهم الصوتية توصل من الأستاذ.",
+ "levels": [
+  [
+   16,
+   "A1.1"
+  ],
+  [
+   23,
+   "A1.2"
+  ],
+  [
+   null,
+   "A2.1"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "text": "Wann holt die Frau ihren Mann von der Arbeit ab?",
+   "options": [
+    "Um vier Uhr.",
+    "Um halb sechs.",
+    "Um sechs Uhr."
+   ],
+   "type": "mc",
+   "audio": "exams/audio/a1/q01.mp3",
+   "passage": "Hören – Teil 1: Sie hören jeden Text zweimal. Was ist richtig – a, b oder c?"
+  },
+  {
+   "n": 2,
+   "text": "Was isst der Mann im Restaurant?",
+   "options": [
+    "Fisch.",
+    "Pizza.",
+    "Schnitzel."
+   ],
+   "type": "mc",
+   "audio": "exams/audio/a1/q03.mp3"
+  },
+  {
+   "n": 3,
+   "text": "Wo ist das Stadtmuseum?",
+   "options": [
+    "Am Fluss.",
+    "An der Kirche.",
+    "Am Rathaus."
+   ],
+   "type": "mc",
+   "audio": "exams/audio/a1/q04.mp3"
+  },
+  {
+   "n": 4,
+   "text": "Was macht Erik am Donnerstag?",
+   "options": [
+    "Er geht ins Kino.",
+    "Er geht zum Fussball.",
+    "Er geht zum Spanischkurs."
+   ],
+   "type": "mc",
+   "audio": "exams/audio/a1/q05.mp3"
+  },
+  {
+   "n": 5,
+   "text": "Wo wohnt Michaela?",
+   "options": [
+    "Bäckerstraße 2.",
+    "Bäckerstraße 42.",
+    "Bäckerstraße 46."
+   ],
+   "type": "mc",
+   "audio": "exams/audio/a1/q06.mp3"
+  },
+  {
+   "n": 6,
+   "text": "Im Supermarkt ist Obst heute besonders billig.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc",
+   "audio": "exams/audio/a1/q07.mp3",
+   "passage": "Hören – Teil 2: Sie hören jede Ansage einmal. Richtig oder falsch?"
+  },
+  {
+   "n": 7,
+   "text": "Frau Hofmann soll in Halle 4 kommen.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc",
+   "audio": "exams/audio/a1/q08.mp3"
+  },
+  {
+   "n": 8,
+   "text": "Am Samstag kann man auf dem Markt tanzen.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc",
+   "audio": "exams/audio/a1/q09.mp3"
+  },
+  {
+   "n": 9,
+   "text": "Wann trifft sich der Englischkurs?",
+   "options": [
+    "Um drei Uhr.",
+    "Um sieben Uhr.",
+    "Um neun Uhr."
+   ],
+   "type": "mc",
+   "audio": "exams/audio/a1/q11.mp3",
+   "passage": "Hören – Teil 3: Sie hören jeden Text zweimal. Was ist richtig – a, b oder c?"
+  },
+  {
+   "n": 10,
+   "text": "Was hat Katharina bei Sandra vergessen?",
+   "options": [
+    "Eine CD.",
+    "Eine DVD.",
+    "Ein Handy."
+   ],
+   "type": "mc",
+   "audio": "exams/audio/a1/q12.mp3"
+  },
+  {
+   "n": 11,
+   "text": "Wo treffen sich Sebastian und seine Mutter?",
+   "options": [
+    "Am Zug.",
+    "An der Bushaltestelle.",
+    "An der Information."
+   ],
+   "type": "mc",
+   "audio": "exams/audio/a1/q13.mp3"
+  },
+  {
+   "n": 12,
+   "text": "Wie lange warten Peters Freunde noch auf ihn?",
+   "options": [
+    "5 Minuten.",
+    "8 Minuten.",
+    "15 Minuten."
+   ],
+   "type": "mc",
+   "audio": "exams/audio/a1/q14.mp3"
+  },
+  {
+   "n": 13,
+   "text": "Wann hat Klaus Zeit für den Weihnachtsmarkt?",
+   "options": [
+    "Am Freitag.",
+    "Am Samstag.",
+    "Am Sonntag."
+   ],
+   "type": "mc",
+   "audio": "exams/audio/a1/q15.mp3"
+  },
+  {
+   "n": 14,
+   "text": "Das Schlafzimmer in der Wohnung ist dunkel.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc",
+   "passage": "Lesen – Teil 1: Richtig oder falsch?<br><br><b>Text 1 – E-Mail</b><br>An: linda.meier@mail.de · Von: julia.franz@yohau.com · Betreff: Umzug<br><br>Hallo Linda,<br>ich ziehe morgen um. Markus und ich ziehen zusammen! In der Wohnung ist alles toll! Na ja, fast alles. Das Wohnzimmer ist leider sehr dunkel. Aber das Schlafzimmer ist ruhig und hell. Ich rufe dich am Wochenende an und erzähle dir alles ganz genau. Und du musst uns auch bald in der Wohnung besuchen!<br><br>Liebe Grüße<br>Deine Julia"
+  },
+  {
+   "n": 15,
+   "text": "Linda kommt Julia am Wochenende besuchen.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 16,
+   "text": "Steffi fährt am Vormittag nach Nürnberg.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc",
+   "passage": "<b>Text 2 – E-Mail</b><br>An: johannes.steiner@postbote.de · Von: steffi.frommel@mail.de · Betreff: unser Treffen!<br><br>Lieber Johannes,<br>ich freue mich schon sehr auf unser Treffen! Leider habe ich am Montagvormittag noch einen Termin und kann erst mittags losfahren. Ich komme um 15:00 Uhr am Bahnhof in Nürnberg an und nehme dann den Bus zur Kirchstraße. Kannst Du mich an der Haltestelle Kirchstraße abholen? Und schreib mir doch bitte noch deine Handynummer. Nur für den Notfall.<br><br>Bis Montag! Liebe Grüße<br>Steffi"
+  },
+  {
+   "n": 17,
+   "text": "Johannes soll Steffi an einer Bushaltestelle abholen.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 18,
+   "text": "Steffi möchte die Handynummer von Johannes wissen.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 19,
+   "text": "Sie möchten ein paar Bücher verkaufen.",
+   "options": [
+    "www.buecherzimmer-hamburg.de",
+    "www.hamburger-buechermarkt.net"
+   ],
+   "type": "mc",
+   "passage": "Lesen – Teil 2: Wo finden Sie die Informationen – a oder b?<br><br><b>a · www.buecherzimmer-hamburg.de – Das Bücherzimmer</b><br>Sie wollen Bücher kaufen, aber nicht viel bezahlen? Dann besuchen Sie das Bücherzimmer.<br>• Unser Bücherangebot • Unsere Preise • Kontakt<br><br><b>b · www.hamburger-buechermarkt.net – Hamburger Büchermarkt</b><br>Bei uns können Sie ganz einfach Bücher online kaufen und verkaufen. Schnell, sicher und zuverlässig.<br>• Meine Angebote • Hilfe • Kontakt"
+  },
+  {
+   "n": 20,
+   "text": "Sie möchten Theaterkarten im Internet kaufen.",
+   "options": [
+    "www.KND.de",
+    "www.KKS.net"
+   ],
+   "type": "mc",
+   "passage": "<b>a · www.KND.de – Kulturnetzwerk Deutschland</b><br>Bestellen Sie auf unserer Homepage Tickets für kulturelle Veranstaltungen (Theater, Festival, Konzert) in ganz Deutschland.<br>☑ Veranstaltungen ☑ Preise ☑ Bestellung ☑ Kontakt<br><br><b>b · www.KKS.net – Konzertkarten-Service</b><br>Sie wollen ein Konzert besuchen? Bei uns ist für jeden Musikfan etwas dabei. Einfach und sicher Karten online reservieren.<br>• Konzerte • Preise • Reservierungen"
+  },
+  {
+   "n": 21,
+   "text": "Sie möchten umziehen und suchen eine Umzugsfirma.",
+   "options": [
+    "umzugsprovisaz@gmx.de",
+    "089-123456"
+   ],
+   "type": "mc",
+   "passage": "<b>a · Neue Wege – Umzugsprofis in Ihrer Nähe</b><br>Die A bis Z Umzugsprofis helfen Ihnen beim Umzug. Es gibt uns überall in Deutschland – bestimmt auch in Ihrer Nähe. Schreiben Sie uns: umzugsprovisaz@gmx.de<br><br><b>b</b><br>Sie wollen umziehen, aber Sie möchten Omas Schrank nicht mitnehmen? Dann rufen Sie uns an! Wir kaufen Ihre Möbel und holen sie ab. Telefon: 0 89-12 34 56"
+  },
+  {
+   "n": 22,
+   "text": "Sie suchen einen Partner / eine Partnerin für sportliche Aktivitäten in der Freizeit.",
+   "options": [
+    "jonas.meyer@web.de",
+    "anna.blume@t-online.de"
+   ],
+   "type": "mc",
+   "passage": "<b>a</b><br>Hallo, ich bin Jonas, 21 Jahre alt, Student. Ich lese viele Bücher und gehe gerne ins Kino. Aber am liebsten sehe ich mir ein gutes Fußballspiel im Fernsehen an. jonas.meyer@web.de<br><br><b>b</b><br>Hi, ich bin Anna. Ich fahre gerne Fahrrad, gehe joggen oder ich gehe mit meinem Hund spazieren. Sport ist ganz wichtig für mich. Schreib mir: anna.blume@t-online.de"
+  },
+  {
+   "n": 23,
+   "text": "Sie möchten wissen: Wie kommt man vom Flughafen Frankfurt in die Stadt?",
+   "options": [
+    "www.flughafenfrankfurt.de",
+    "www.flughafenparker.de"
+   ],
+   "type": "mc",
+   "passage": "<b>a · www.flughafenfrankfurt.de</b><br>Willkommen auf dem Frankfurter Flughafen.<br>Flüge: • Abflug • Ankunft · Anreise: • Mit dem Auto • Bus und Bahn • Taxi · Reisebüro<br><br><b>b · www.flughafenparker.de</b><br>Billig und sicher parken am Frankfurter Flughafen.<br>• Parkplatz-Preise • Parkplatz reservieren • Bus vom Parkplatz zu den Terminals • Unser Service • Kontakt"
+  },
+  {
+   "n": 24,
+   "text": "Führungen gibt es für Gruppen ab 10 Personen.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc",
+   "passage": "Lesen – Teil 3: Richtig oder falsch?<br><br><b>An der Tür einer Kirche</b><br>Führung durch die Kirche – täglich um 10:00 und um 15:00 Uhr, ab 5 Besuchern."
+  },
+  {
+   "n": 25,
+   "text": "Man kann sein Ticket im Zug kaufen.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc",
+   "passage": "<b>Am Zug</b><br>• Nur mit Fahrkarte einsteigen.<br>• Im Zug kein Verkauf."
+  },
+  {
+   "n": 26,
+   "text": "Der Bus Nummer 12 hält nicht an dieser Haltestelle.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc",
+   "passage": "<b>An der Bushaltestelle</b><br>Bus 12 hält seit dem 1. Januar an der Haltestelle Blumenstraße (nach 100 Metern auf der rechten Seite)."
+  },
+  {
+   "n": 27,
+   "text": "In dieser Diskothek können Sie heute tanzen.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc",
+   "passage": "<b>Am Eingang zur Diskothek</b><br>Die Diskothek ist heute geschlossen.<br>Nächsten Samstag ab 22:00 Uhr: Party mit DJ Knörke."
+  },
+  {
+   "n": 28,
+   "text": "Schiffe fahren nur in den Frühlings- und Sommermonaten.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc",
+   "passage": "<b>Am See</b><br>• Schiffsverkehr von 01. April bis 30. September, täglich alle 45 Minuten von 9:00 Uhr bis 17:00 Uhr.<br>• Von 01. November bis 31. März kein Schiffsverkehr."
+  },
+  {
+   "n": 29,
+   "text": "Geburtstag:",
+   "type": "text",
+   "passage": "Schreiben – Teil 1: Ihr Freund Björn Andersson (geboren am 23.09.1979) ist vor drei Wochen nach Deutschland gekommen. Er ist Ingenieur und arbeitet die nächsten zwei Jahre in einer schwedischen Firma in München. Er möchte Mitglied in einem Sport-Club werden und dort nach der Arbeit Tennis spielen. Tragen Sie die fünf fehlenden Informationen in das Formular ein.<br><br><b>Fit24 – Anmeldung</b><br>Familienname, Vorname: Andersson, Björn<br>Adresse: Schulstraße 17, 80634 München<br>Telefonnummer: 0177/1231236<br>Dauer der Mitgliedschaft: 6 / 12 / 24 Monate<br>Sportart: Fußball / Tennis / Fitness / Tanzen<br>Zeitraum: vormittags / nachmittags / abends"
+  },
+  {
+   "n": 30,
+   "text": "Beruf:",
+   "type": "text"
+  },
+  {
+   "n": 31,
+   "text": "Dauer der Mitgliedschaft:",
+   "type": "text"
+  },
+  {
+   "n": 32,
+   "text": "Sportart:",
+   "type": "text"
+  },
+  {
+   "n": 33,
+   "text": "Zeitraum:",
+   "type": "text"
+  }
+ ]
+}

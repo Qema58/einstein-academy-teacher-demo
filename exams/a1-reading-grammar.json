@@ -1,0 +1,765 @@
+{
+ "id": "a1-reading-grammar",
+ "title": "Deutsch A1 – Lesen & Grammatik",
+ "pill": "A1",
+ "desc": "امتحان Deutsch A1: قراءة وقواعد",
+ "hint": "الأسئلة الكتابية وأسئلة الاستماع والكتابة بيصححها المدرس. الصوت بتاع الاستماع هيتضاف لاحقًا.",
+ "levels": [
+  [
+   28,
+   "A1.1"
+  ],
+  [
+   42,
+   "A1.2"
+  ],
+  [
+   null,
+   "A2.1"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "text": "Susanne und Guido haben ein Haus auf dem Land.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc",
+   "passage": "<b>Teil 1:</b> Wie wohnt Familie Wirth? Richtig oder falsch? Kreuzen Sie an.<br><br>Susanne Wirth und ihr Mann Guido wohnen auf dem Land in Österreich, ein wenig südlich von Graz. Sie haben dort ein Haus mit Garten. Susanne erzählt: „Mein Haus ist ein Einfamilienhaus mit zwei Stockwerken: Wohnzimmer, Esszimmer, Küche und Toilette sind im Erdgeschoss, drei Schlafzimmer und zwei Badezimmer sind im ersten Stock. Jetzt ist das Haus fast zu groß, denn meine Kinder studieren in Wien und haben dort zusammen eine Wohnung. Aber sie haben auch immer noch ihre Zimmer bei uns. Wir alle lieben das Haus, es ist hell und gemütlich – und wir haben einen Garten! Mein Mann und ich sind sehr gern im Garten, die Arbeit macht uns Spaß. Nein, ich möchte nicht in der Stadt leben!“"
+  },
+  {
+   "n": 2,
+   "text": "Susanne findet ihr Haus sehr klein.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 3,
+   "text": "Es hat nur ein Badezimmer.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 4,
+   "text": "Die Kinder wohnen in der Stadt.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 5,
+   "text": "Guido findet: Der Garten macht viel Arbeit.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 6,
+   "text": "Camilla ist Studentin. (Beispiel: Camilla)",
+   "options": [
+    "Camilla",
+    "Gregor",
+    "Gisela",
+    "Gregor und Gisela",
+    "Die Kinder"
+   ],
+   "type": "mc",
+   "passage": "<b>Teil 2:</b> Lesen Sie die Texte und wählen Sie den richtigen Namen.<br><br><b>Gregor Diehl</b> lebt mit seiner Frau <b>Gisela</b> und ihren drei Kindern in Brasilien. Er arbeitet bei Siemens in Rio de Janeiro, die Arbeit ist interessant. Gisela hat im Moment keine Arbeit, sie lernt Portugiesisch in einer Sprachschule. Die Kinder Nora (9 Jahre) und Inge (7 Jahre) besuchen die Deutsche Schule, Karin (4 Jahre) ist im Kindergarten. Die Kinder sprechen Deutsch und Portugiesisch.<br><br><b>Camilla Ahtisaari</b> wohnt in Tampere in Finnland. Sie studiert Medizin und arbeitet zwei Tage in der Woche in einer Klinik. Für Sport, Hobbys, Freunde und Familie hat sie wenig Zeit, aber sie spielt in einem Studentenorchester. Später möchte Camilla in Helsinki arbeiten und mehr Zeit für Freunde und Musik haben. Sie spricht Schwedisch, Finnisch und Englisch."
+  },
+  {
+   "n": 7,
+   "text": "______ haben drei Kinder.",
+   "options": [
+    "Camilla",
+    "Gregor",
+    "Gisela",
+    "Gregor und Gisela",
+    "Die Kinder"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 8,
+   "text": "______ arbeitet nicht.",
+   "options": [
+    "Camilla",
+    "Gregor",
+    "Gisela",
+    "Gregor und Gisela",
+    "Die Kinder"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 9,
+   "text": "______ arbeitet in Rio de Janeiro.",
+   "options": [
+    "Camilla",
+    "Gregor",
+    "Gisela",
+    "Gregor und Gisela",
+    "Die Kinder"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 10,
+   "text": "______ sprechen zwei Sprachen.",
+   "options": [
+    "Camilla",
+    "Gregor",
+    "Gisela",
+    "Gregor und Gisela",
+    "Die Kinder"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 11,
+   "text": "______ macht Musik und spricht drei Sprachen.",
+   "options": [
+    "Camilla",
+    "Gregor",
+    "Gisela",
+    "Gregor und Gisela",
+    "Die Kinder"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 12,
+   "text": "Können Sie das bitte buchstabieren?",
+   "options": [
+    "a) O.k., 15 Minuten. Sie haben Zeit für einen Kaffee.",
+    "b) Bei ZEISS-Optik in Jena.",
+    "c) Gern. Wörterbuch: W-Ö-R-T-E-R-B-U-C-H.",
+    "d) Nein, sprechen Sie bitte langsamer.",
+    "e) Ja klar. Wo ist der Stift?",
+    "f) Ja: Fenster, das Fenster."
+   ],
+   "type": "mc",
+   "passage": "<b>Teil 3:</b> Fragen und Antworten im Deutschkurs. Was passt zusammen?<br><br>a) O.k., 15 Minuten. Sie haben Zeit für einen Kaffee.<br>b) Bei ZEISS-Optik in Jena.<br>c) Gern. Wörterbuch: W-Ö-R-T-E-R-B-U-C-H.<br>d) Nein, sprechen Sie bitte langsamer.<br>e) Ja klar. Wo ist der Stift?<br>f) Ja: Fenster, das Fenster."
+  },
+  {
+   "n": 13,
+   "text": "Können Sie das bitte wiederholen?",
+   "options": [
+    "a) O.k., 15 Minuten. Sie haben Zeit für einen Kaffee.",
+    "b) Bei ZEISS-Optik in Jena.",
+    "c) Gern. Wörterbuch: W-Ö-R-T-E-R-B-U-C-H.",
+    "d) Nein, sprechen Sie bitte langsamer.",
+    "e) Ja klar. Wo ist der Stift?",
+    "f) Ja: Fenster, das Fenster."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 14,
+   "text": "Wo arbeiten Sie?",
+   "options": [
+    "a) O.k., 15 Minuten. Sie haben Zeit für einen Kaffee.",
+    "b) Bei ZEISS-Optik in Jena.",
+    "c) Gern. Wörterbuch: W-Ö-R-T-E-R-B-U-C-H.",
+    "d) Nein, sprechen Sie bitte langsamer.",
+    "e) Ja klar. Wo ist der Stift?",
+    "f) Ja: Fenster, das Fenster."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 15,
+   "text": "Können wir eine Pause machen?",
+   "options": [
+    "a) O.k., 15 Minuten. Sie haben Zeit für einen Kaffee.",
+    "b) Bei ZEISS-Optik in Jena.",
+    "c) Gern. Wörterbuch: W-Ö-R-T-E-R-B-U-C-H.",
+    "d) Nein, sprechen Sie bitte langsamer.",
+    "e) Ja klar. Wo ist der Stift?",
+    "f) Ja: Fenster, das Fenster."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 16,
+   "text": "Können Sie mich gut verstehen?",
+   "options": [
+    "a) O.k., 15 Minuten. Sie haben Zeit für einen Kaffee.",
+    "b) Bei ZEISS-Optik in Jena.",
+    "c) Gern. Wörterbuch: W-Ö-R-T-E-R-B-U-C-H.",
+    "d) Nein, sprechen Sie bitte langsamer.",
+    "e) Ja klar. Wo ist der Stift?",
+    "f) Ja: Fenster, das Fenster."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 17,
+   "text": "Können Sie das bitte anschreiben?",
+   "options": [
+    "a) O.k., 15 Minuten. Sie haben Zeit für einen Kaffee.",
+    "b) Bei ZEISS-Optik in Jena.",
+    "c) Gern. Wörterbuch: W-Ö-R-T-E-R-B-U-C-H.",
+    "d) Nein, sprechen Sie bitte langsamer.",
+    "e) Ja klar. Wo ist der Stift?",
+    "f) Ja: Fenster, das Fenster."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 18,
+   "text": "Burak kommt aus Berlin.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc",
+   "passage": "<b>Teil 5:</b> Lesen Sie den Text und kreuzen Sie an: richtig oder falsch.<br><br>Mein Name ist Burak. Ich komme aus der Türkei, aber ich wohne jetzt in Berlin. Dort arbeite ich als Koch in einem Restaurant. Ich fahre mit dem Bus zur Arbeit. Meine Arbeit ist sehr interessant und macht mir viel Spaß. Meine Kollegen hier sind sehr hilfsbereit. Mein Chef ist leider etwas streng. Ich arbeite von Montag bis Freitag 9 Stunden. Jeden Tag muss ich leider früh aufstehen. Meine Arbeit beginnt um 10 Uhr. Neben meiner Arbeit besuche ich einen Deutschkurs. Der Kurs ist am Montag und Donnerstag. Er ist sehr nützlich für mich und auch sehr interessant. Am Wochenende mache ich sehr gern Ausflüge. Am Abend treffe ich immer meine Freunde und wir gehen zusammen spazieren. Manchmal gehen wir ebenso in ein Restaurant. Da kann man viele Gerichte wie zum Beispiel „Reis, Nudeln, Salat, Fleisch und Fisch“ bestellen. Wir verbringen zusammen schöne Zeit. Oft gehen wir auch in den Park und spielen dort Fußball. Wir können super Fußball spielen. In der Nacht lese ich ein Buch und dann schlafe ich."
+  },
+  {
+   "n": 19,
+   "text": "Er arbeitet als Koch.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 20,
+   "text": "Burak geht zur Arbeit zu Fuß.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 21,
+   "text": "Die Arbeit ist etwas langweilig.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 22,
+   "text": "Die Kollegen sind sehr hilfsbereit.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 23,
+   "text": "Der Chef ist nicht so gut.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 24,
+   "text": "Die Arbeit endet um 18 Uhr.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 25,
+   "text": "Der Kurs ist dreimal in der Woche.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 26,
+   "text": "Er macht sehr gern Ausflüge nur am Samstag.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 27,
+   "text": "Am Abend trifft er die Freunde.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 28,
+   "text": "Er und seine Freunde spielen immer Fußball im Park.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 29,
+   "text": "Er kann ein bisschen Fußball spielen.",
+   "options": [
+    "Richtig",
+    "Falsch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 30,
+   "text": "Wir brauchen ____ Brot.",
+   "options": [
+    "den",
+    "die",
+    "das"
+   ],
+   "type": "mc",
+   "passage": "<b>Grammatikteil:</b> den, die oder das? Wählen Sie den richtigen Artikel."
+  },
+  {
+   "n": 31,
+   "text": "Ich mache ____ Hausaufgabe.",
+   "options": [
+    "den",
+    "die",
+    "das"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 32,
+   "text": "Er kocht ____ Nudeln.",
+   "options": [
+    "den",
+    "die",
+    "das"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 33,
+   "text": "Julia kauft ____ Käse.",
+   "options": [
+    "den",
+    "die",
+    "das"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 34,
+   "text": "Hannes trinkt ____ Kaffee.",
+   "options": [
+    "den",
+    "die",
+    "das"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 35,
+   "text": "Hast du ____ Zeitung?",
+   "options": [
+    "den",
+    "die",
+    "das"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 36,
+   "text": "Familie Meier bringt ____ Gemüse mit.",
+   "options": [
+    "den",
+    "die",
+    "das"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 37,
+   "text": "Der Vater hat ____ Schirm.",
+   "options": [
+    "den",
+    "die",
+    "das"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 38,
+   "text": "Lest ihr ____ Buch?",
+   "options": [
+    "den",
+    "die",
+    "das"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 39,
+   "text": "Sie kaufen ____ Schuhe.",
+   "options": [
+    "den",
+    "die",
+    "das"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 40,
+   "text": "Das Mädchen ____ das Buch. (lesen)",
+   "type": "text",
+   "passage": "<b>Starke Verben:</b> Setzen Sie das Verb in der richtigen Form ein. (Schriftlich, der Lehrer korrigiert.)"
+  },
+  {
+   "n": 41,
+   "text": "Wir ____ nach Polen. (fahren)",
+   "type": "text"
+  },
+  {
+   "n": 42,
+   "text": "Der Lehrer ____ zu leise. (sprechen)",
+   "type": "text"
+  },
+  {
+   "n": 43,
+   "text": "Wann ____ ihr eure Freunde? (treffen)",
+   "type": "text"
+  },
+  {
+   "n": 44,
+   "text": "Ich ____ gern Eis. (essen)",
+   "type": "text"
+  },
+  {
+   "n": 45,
+   "text": "____ du im Hotel? (schlafen)",
+   "type": "text"
+  },
+  {
+   "n": 46,
+   "text": "Die Mutter ____ das Kind. (waschen)",
+   "type": "text"
+  },
+  {
+   "n": 47,
+   "text": "Was ____ du zum Frühstück? (essen)",
+   "type": "text"
+  },
+  {
+   "n": 48,
+   "text": "Khaled ____ Englisch und Deutsch. (sprechen)",
+   "type": "text"
+  },
+  {
+   "n": 49,
+   "text": "Herr Meier, wann ____ Sie nach Berlin? (fahren)",
+   "type": "text"
+  },
+  {
+   "n": 50,
+   "text": "Ich ____ meine Eltern ____. (anrufen)",
+   "type": "text",
+   "passage": "<b>Trennbare Verben:</b> Setzen Sie das Verb in der richtigen Form ein. (Schriftlich, der Lehrer korrigiert.)"
+  },
+  {
+   "n": 51,
+   "text": "Die Freunde ____ das Mädchen ____. (abholen)",
+   "type": "text"
+  },
+  {
+   "n": 52,
+   "text": "____ du den Käse ____? (einkaufen)",
+   "type": "text"
+  },
+  {
+   "n": 53,
+   "text": "Die Party ____ um 20.00 Uhr ____. (anfangen)",
+   "type": "text"
+  },
+  {
+   "n": 54,
+   "text": "Herr Müller, was ____ Sie ____? (mitbringen)",
+   "type": "text"
+  },
+  {
+   "n": 55,
+   "text": "Ich habe ein Geschenk ____. (bekommen)",
+   "type": "text"
+  },
+  {
+   "n": 56,
+   "text": "Die Möbel sind ____. (ankommen)",
+   "type": "text"
+  },
+  {
+   "n": 57,
+   "text": "Wir haben das Museum ____. (besuchen)",
+   "type": "text"
+  },
+  {
+   "n": 58,
+   "text": "Mark arbeitet ____ Kellner ____ Rivo Café.",
+   "options": [
+    "bei / als",
+    "als / bei",
+    "in / als",
+    "in / bei"
+   ],
+   "type": "mc",
+   "passage": "<b>Wählen Sie die richtige Antwort (A, B, C oder D).</b>"
+  },
+  {
+   "n": 59,
+   "text": "Wie alt sind ____ Eltern? – Sie ____ 60 Jahre alt.",
+   "options": [
+    "deine / sind",
+    "mein / ist",
+    "meine / bist",
+    "dein / sind"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 60,
+   "text": "Welche Sprachen ____ deine Schwester?",
+   "options": [
+    "sprechen",
+    "sprichst",
+    "spricht",
+    "sprecht"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 61,
+   "text": "Was kostet ____ Bild? – ____ kostet 30 Euro.",
+   "options": [
+    "der / Er",
+    "die / Sie",
+    "das / Es",
+    "der / Sie"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 62,
+   "text": "Was ist das? – Das ist ____ Streichholz.",
+   "options": [
+    "ein",
+    "eine",
+    "einen",
+    "einer"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 63,
+   "text": "Mario hat ____ Computer und auch ____ Drucker.",
+   "options": [
+    "ein / ein",
+    "einen / eine",
+    "einen / einen",
+    "ein / eine"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 64,
+   "text": "Wie viele ____ haben Sie?",
+   "options": [
+    "Uhr",
+    "Uhren",
+    "Uhrs",
+    "Uhre"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 65,
+   "text": "Lena ____ super ____.",
+   "options": [
+    "kann / backen",
+    "kannst / backt",
+    "kann / backst",
+    "könnt / backen"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 66,
+   "text": "Was ist richtig?",
+   "options": [
+    "Leider ich habe keine Zeit.",
+    "Ich leider habe keine Zeit.",
+    "Leider habe ich keine Zeit.",
+    "Keine Zeit ich habe leider."
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 67,
+   "text": "____ spielst du Fußball? – Ich spiele immer ____ Dienstag ____ 20 Uhr.",
+   "options": [
+    "Warum / um / am",
+    "Wann / am / um",
+    "Was / am / um",
+    "Wann / um / am"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 68,
+   "text": "____ Samstagnacht höre ich oft Musik.",
+   "options": [
+    "Am",
+    "Um",
+    "Im",
+    "in der"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 69,
+   "text": "____ du gern Bücher?",
+   "options": [
+    "Lest",
+    "Liest",
+    "Liesst",
+    "Lesen"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 70,
+   "text": "Er ____ nach Österreich fliegen.",
+   "options": [
+    "möchte",
+    "möchtet",
+    "möchten",
+    "möchtest"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 71,
+   "text": "Anna und ich ____ Reis.",
+   "options": [
+    "magen",
+    "mögen",
+    "mag",
+    "magst"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 72,
+   "text": "Der Zug ____ auf Gleis 3 ____.",
+   "options": [
+    "fahrt / ab",
+    "fahren / an",
+    "fährt / ab",
+    "fährst / auf"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 73,
+   "text": "Wann ____ du jeden Tag ____?",
+   "options": [
+    "stehst / an",
+    "stehen / mit",
+    "stehst / auf",
+    "steht / ab"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 74,
+   "text": "____ ihr einen Laptop ____?",
+   "options": [
+    "hat / bekommen",
+    "habt / bekommt",
+    "haben / bekommt",
+    "habt / bekommen"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 75,
+   "text": "1. Was trinkt Julian? a) einen Cappuccino  b) einen Kaffee  c) einen Orangensaft",
+   "type": "text",
+   "passage": "<b>Hören – Teil 1:</b> Was ist richtig? Wählen Sie a, b oder c. Sie hören jeden Text zweimal. (Audio kommt später. Schreiben Sie den Buchstaben a, b oder c.)"
+  },
+  {
+   "n": 76,
+   "text": "2. Wie teuer ist der Küchenschrank? a) 29 Euro  b) 89 Euro  c) 98 Euro",
+   "type": "text"
+  },
+  {
+   "n": 77,
+   "text": "3. Wo war Frau Schmitz? a) in Neustadt  b) in Bern  c) in Berlin",
+   "type": "text"
+  },
+  {
+   "n": 78,
+   "text": "4. Die Studenten haben heute keine Hausaufgabe.",
+   "type": "text",
+   "passage": "<b>Hören – Teil 2:</b> Richtig oder falsch? Sie hören jeden Text einmal. (Audio kommt später. Schreiben Sie Richtig oder Falsch.)"
+  },
+  {
+   "n": 79,
+   "text": "5. Die Studentin heißt Anja und lebt im Studentenwohnheim.",
+   "type": "text"
+  },
+  {
+   "n": 80,
+   "text": "6. Salzburg liegt im Westen von Österreich.",
+   "type": "text"
+  },
+  {
+   "n": 81,
+   "text": "7. Die Vorwahl ist: a) 02318  b) 03281  c) 02381",
+   "type": "text",
+   "passage": "<b>Hören – Teil 3:</b> Was ist richtig? Wählen Sie a, b oder c. Sie hören jeden Text zweimal. (Audio kommt später. Schreiben Sie den Buchstaben.)"
+  },
+  {
+   "n": 82,
+   "text": "8. Die Nummer ist: a) 0171 853 87 89  b) 0173 853 87 89  c) 0173 853 87 80",
+   "type": "text"
+  },
+  {
+   "n": 83,
+   "text": "9. Die Nummer ist: a) 62 55 89 78  b) 62 55 89 79  c) 63 55 78 79",
+   "type": "text"
+  },
+  {
+   "n": 84,
+   "text": "Schreiben: Schreiben Sie hier Ihren Text. (Das Thema gibt der Lehrer vor.)",
+   "type": "text",
+   "passage": "<b>Schreiben Teil</b>"
+  }
+ ]
+}

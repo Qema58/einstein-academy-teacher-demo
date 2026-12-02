@@ -1,0 +1,487 @@
+{
+ "id": "pluspunkt-b1",
+ "title": "Einstufungstest Pluspunkt Deutsch B1",
+ "pill": "Einstufungstest B1",
+ "desc": "اختبار تحديد مستوى اللغة الألمانية B1. اكتب اسمك وكود الدخول لبدء الامتحان. الكود يُستخدم مرة واحدة فقط.",
+ "hint": "40 سؤالًا · التصحيح تلقائي للاختياري فقط · النتيجة والمستوى يظهران فور التسليم",
+ "levels": [
+  [
+   18,
+   "B1.1"
+  ],
+  [
+   32,
+   "B1.2"
+  ],
+  [
+   null,
+   "B2.1"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "passage": null,
+   "text": "Max macht es viel Spaß, am Wochenende mit seinen Freunden ____.",
+   "options": [
+    "kaufen ein",
+    "einzukaufen",
+    "einkaufen",
+    "zu einkaufen"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 2,
+   "passage": null,
+   "text": "____ ich sechs Jahre alt war, bin ich in die Schule gekommen.",
+   "options": [
+    "Wann",
+    "Wie",
+    "Wenn",
+    "Als"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 3,
+   "passage": null,
+   "text": "Herr Ehrlicher nimmt ein Taxi, ____ nicht zu spät zu kommen.",
+   "options": [
+    "um",
+    "damit",
+    "weil",
+    "–"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 4,
+   "passage": null,
+   "text": "Ich suche einen Partner mit ____ Job.",
+   "options": [
+    "einem guten",
+    "ein guter",
+    "einen guten",
+    "einer guten"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 5,
+   "passage": null,
+   "text": "Meiner Meinung ____ sollte man ehrlich sein.",
+   "options": [
+    "auf",
+    "nach",
+    "über",
+    "zu"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 6,
+   "passage": null,
+   "text": "Auf dem Markt gibt es heute ____ Salat.",
+   "options": [
+    "frisch grün",
+    "frische grüne",
+    "frischen grünen",
+    "frischer grüner"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 7,
+   "passage": null,
+   "text": "Abends bin ich müde. ____ nehme ich mir Zeit für die Kinder.",
+   "options": [
+    "Aber",
+    "Obwohl",
+    "Sondern",
+    "Trotzdem"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 8,
+   "passage": null,
+   "text": "Ich möchte eine gute Arbeit finden. ____ lerne ich Deutsch.",
+   "options": [
+    "Denn",
+    "Deshalb",
+    "Und",
+    "Weil"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 9,
+   "passage": null,
+   "text": "____ das Wetter schlecht ist, fahre ich mit dem Rad.",
+   "options": [
+    "Als",
+    "Denn",
+    "Deshalb",
+    "Obwohl"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 10,
+   "passage": "Im Haus von Familie Kranz leben mehrere Generationen unter einem Dach. Das hat viele Vorteile, aber es ist auch nicht immer einfach. Die Meinungen in der Familie sind oft unterschiedlich und dann kann es Streit geben. Aber das Zusammenleben funktioniert gut, weil es für alle Regeln gibt. So gibt es zum Beispiel einen Plan, wann wer die Gartenarbeit oder den Hausputz machen muss.",
+   "text": "Die Generationen leben gut zusammen, obwohl es immer wieder Probleme gibt.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "tf"
+  },
+  {
+   "n": 11,
+   "passage": null,
+   "text": "Während ___ Studiums musste ich arbeiten.",
+   "options": [
+    "des",
+    "dem",
+    "das",
+    "der"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 12,
+   "passage": null,
+   "text": "Nachdem ich das Essen ___, sehe ich fern.",
+   "options": [
+    "gemacht hatte",
+    "machte",
+    "mache",
+    "gemacht habe"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 13,
+   "passage": null,
+   "text": "Die Arbeitsplätze sind sicher, denn die Mitarbeiter haben ___ für drei Jahre.",
+   "options": [
+    "Betriebsrat",
+    "Konkurrenz",
+    "Kündigungsschutz",
+    "Arbeitskonflikt"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 14,
+   "passage": null,
+   "text": "Früher ___ die Menschen oft sieben Tage die Woche ohne Kündigungsschutz und Krankenversicherung.",
+   "options": [
+    "arbeiten",
+    "arbeiteten",
+    "arbeitete",
+    "gearbeitet"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 15,
+   "passage": null,
+   "text": "Ich kann mir kaum vorstellen, dass es früher keine E-Mails ___.",
+   "options": [
+    "gab",
+    "gabt",
+    "gabst",
+    "gaben"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 16,
+   "passage": null,
+   "text": "Wenn ich jetzt Urlaub hätte, ___ ich nach Spanien fahren.",
+   "options": [
+    "wäre",
+    "wurde",
+    "hätte",
+    "würde"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 17,
+   "passage": null,
+   "text": "Zieh ___ einen Pullover an, es ist kalt.",
+   "options": [
+    "sich",
+    "sie",
+    "dir",
+    "dich"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 18,
+   "passage": null,
+   "text": "Wenn ich Gitarre spielen ___, würde ich in einer Band spielen.",
+   "options": [
+    "könnte",
+    "sollte",
+    "hätte",
+    "müsste"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 19,
+   "passage": "In Deutschland gibt es in allen Bundesländern Verbraucherzentralen mit ungefähr 200 Beratungsstellen. Ziel ist es, die Verbraucher bei Fragen des privaten Konsums zu beraten und sie zu informieren, zum Beispiel bei Fragen zu Kaufverträgen, zu Krediten, zu Versprechen aus Gewinnspielen oder zu Versicherungen. Auch wenn man seinen Stromanbieter wechseln möchte oder Fragen zu Lebensmitteln und Ernährung hat, helfen die Verbraucherzentralen weiter. Die Verbraucherzentralen erhalten finanzielle Unterstützung durch den Staat. Trotzdem müssen sie, um arbeiten zu können, auch Beiträge von den Kunden erheben. Einfache Beratungen sind oft kostenlos, für Hilfe bei schwierigeren Fragen muss man bezahlen. Im Internet gibt es außerdem sehr viele Broschüren der Verbraucherzentralen, die man kostenlos bekommt.",
+   "text": "Die Verbraucherzentralen bieten viele kostenlose Dienstleistungen an.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "tf"
+  },
+  {
+   "n": 20,
+   "passage": null,
+   "text": "Bei den Verbraucherzentralen kann man gesunde Lebensmittel kaufen.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "tf"
+  },
+  {
+   "n": 21,
+   "passage": null,
+   "text": "Der Motor ist kontrolliert ___.",
+   "options": [
+    "worden",
+    "wird",
+    "wurde",
+    "geworden"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 22,
+   "passage": null,
+   "text": "Am Samstag wird ein Fest ___.",
+   "options": [
+    "feiern",
+    "gefeiert",
+    "feiert",
+    "zu feiern"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 23,
+   "passage": null,
+   "text": "Sabrina fährt jedes Jahr an ___ Urlaubsort.",
+   "options": [
+    "denselben",
+    "derselbe",
+    "dieselbe",
+    "demselben"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 24,
+   "passage": null,
+   "text": "Wegen Bauarbeiten ist der rechte Fahrstreifen ___.",
+   "options": [
+    "verboten",
+    "gestoppt",
+    "gesperrt",
+    "besetzt"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 25,
+   "passage": null,
+   "text": "Nachdem Robert ein Existenzgründungsseminar ___, konnte er sich leichter selbstständig machen.",
+   "options": [
+    "besucht",
+    "besuchte",
+    "besucht hatte",
+    "besucht hat"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 26,
+   "passage": null,
+   "text": "Auf der Bank: Wir möchten einen Friseursalon aufmachen und würden gern einen Kredit ___.",
+   "options": [
+    "einrichten",
+    "anmelden",
+    "eröffnen",
+    "aufnehmen"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 27,
+   "passage": "Claudia erzählt: Ich habe einen eigenen Friseursalon. Ein Vorteil ist, dass ich jetzt endlich einmal Geld verdienen kann. Früher, als ich angestellt war, habe ich sehr schlecht verdient. Das ist heute sehr viel besser. Ein Problem ist die Konkurrenz. In Kaufhäusern kann man sich die Haare sehr billig schneiden lassen. Trotzdem sind aber viele Kunden bei mir geblieben, weil wir sehr auf Beratung und Service achten und uns viel Zeit für die Kunden nehmen. Ein weiteres Problem ist die Sozialversicherung. Die private Rentenversicherung ist sehr teuer. Obwohl ich sie als Selbstständige nicht abschließen muss, habe ich trotzdem eine abgeschlossen. Auch wenn ich später vielleicht nicht viel Rente bekommen werde, ist das eine kleine Sicherheit. Trotz aller Nachteile bin ich sehr gerne selbstständig. Ich bin unabhängig und kann frei entscheiden, welche Haarschnitte und Dienstleistungen ich anbiete.",
+   "text": "Claudia geht es finanziell besser als früher.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "tf"
+  },
+  {
+   "n": 28,
+   "passage": null,
+   "text": "Claudia findet eine Rentenversicherung nicht wichtig, weil sie glaubt, dass sie später sowieso nicht viel Rente bekommen wird.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "tf"
+  },
+  {
+   "n": 29,
+   "passage": null,
+   "text": "Seit ___, bin ich viel gesünder.",
+   "options": [
+    "ich mache Sport",
+    "mache ich Sport",
+    "ich Sport mache",
+    "Sport mache ich"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 30,
+   "passage": null,
+   "text": "Berlin ist ___ Stadt Deutschlands.",
+   "options": [
+    "größten",
+    "größte",
+    "die größte",
+    "am größten"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 31,
+   "passage": null,
+   "text": "Herr Kohl versucht, möglichst viel Müll zu ___.",
+   "options": [
+    "lassen",
+    "sparen",
+    "vermeiden",
+    "vermissen"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 32,
+   "passage": "Robert Schmidt, 39 Jahre: Wir tun in unserer Familie viel für den Umweltschutz. Wenn wir einkaufen, benutzen wir nicht das Auto, sondern das Fahrrad oder öffentliche Verkehrsmittel. Und wichtig ist für uns auch, dass wenig Müll entsteht. Deshalb kaufen wir, wann immer das möglich ist, Waren ohne oder mit nur wenig Verpackung. Darauf haben wir früher nicht so geachtet. Auch die Mülltrennung ist wichtig. Ich denke, dass sich hier in den letzten Jahren viel verändert hat. Die Leute sind alle viel umweltbewusster geworden. Bei uns im Haus trennt jeder inzwischen den Müll. Auch in der Wohnung kann man viel Energie sparen. Wir heizen im Winter nur die Räume, die wir auch wirklich benutzen. Bevor wir die Wohnung verlassen, stellen wir die Heizung immer auf 18 Grad und schalten das Licht und die Elektrogeräte aus.",
+   "text": "Um die Umwelt zu schützen, kauft Familie Schmidt weniger ein als früher.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "tf"
+  },
+  {
+   "n": 33,
+   "passage": null,
+   "text": "Immer mehr Menschen achten darauf, den Müll zu trennen.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "tf"
+  },
+  {
+   "n": 34,
+   "passage": null,
+   "text": "Familie Schmidt schaltet im Winter nachts die Heizung aus.",
+   "options": [
+    "richtig",
+    "falsch"
+   ],
+   "type": "tf"
+  },
+  {
+   "n": 35,
+   "passage": null,
+   "text": "Im Park sind viele ___ Kinder.",
+   "options": [
+    "spielenden",
+    "spielend",
+    "spielende",
+    "spielender"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 36,
+   "passage": null,
+   "text": "Ich mag sowohl Tee ___ Kaffee.",
+   "options": [
+    "als auch",
+    "oder",
+    "noch",
+    "sondern auch"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 37,
+   "passage": null,
+   "text": "Es gibt Wörter, an die ich mich nur schwer ___ kann.",
+   "options": [
+    "merken",
+    "vergessen",
+    "erinnern",
+    "denken"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 38,
+   "passage": null,
+   "text": "Je mehr man Deutsch spricht, desto ___.",
+   "options": [
+    "sicherer wird man",
+    "wird man sicherer",
+    "sicher wird man",
+    "wird man sicher"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 39,
+   "passage": null,
+   "text": "Die Mitglieder der Parlamente nennt man ___.",
+   "options": [
+    "Bürger",
+    "Abgeordnete",
+    "Minister",
+    "Volk"
+   ],
+   "type": "mc"
+  },
+  {
+   "n": 40,
+   "passage": null,
+   "text": "Bald ___ ich perfekt Deutsch sprechen.",
+   "options": [
+    "wurde",
+    "worden",
+    "wird",
+    "werde"
+   ],
+   "type": "mc"
+  }
+ ]
+}
