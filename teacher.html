@@ -46,6 +46,7 @@ textarea{width:100%;min-height:54px}
 <nav id="nav"></nav><div id="view"></div></div>
 <div class="modal" id="modal"><div class="mb" id="mb"></div></div>
 <script>
+window.onerror=function(m,u,l){var d=document.getElementById('view');if(d)d.insertAdjacentHTML('afterbegin','<div class="demo" dir="ltr">JS error: '+m+' (line '+l+')</div>')};
 const $=id=>document.getElementById(id);
 function rnd(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 const NAMES=['أحمد محمد','آية محمد','ياسمينا محمود','محمود عاطف','محمود متولي','سلمى حسن','عمر خالد','نور الدين علي','مريم إبراهيم','يوسف سعيد','هدى مصطفى','كريم طارق','دينا عادل','حسن رمضان','ندى أشرف','بلال فؤاد','رنا سامي','زياد وائل'];
@@ -53,14 +54,24 @@ const TABS=[['ov','نظرة عامة'],['ex','الامتحانات'],['qs','إح
 let tab='ov',catalog=[],EX=[],RES=[],STU=[],cur=null,sortK='score',sortD=-1,qExam=null,rExam='all',rQ='';
 const LS='ea-teacher-demo-exams';
 function lvl(e,sc){const L=e.levels;for(const [m,n] of L){if(m===null||sc<m)return n}return L[L.length-1][1]}
+function fetchT(u,ms){return Promise.race([fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}),new Promise(function(_,rej){setTimeout(function(){rej(new Error('timeout'))},ms)})])}
+var FALLBACK=[['start-deutsch-a1','Goethe-Zertifikat A1 \u2013 Start Deutsch 1','A1',33],['goethe-a2','Goethe-Zertifikat A2 \u2013 Lesen & Schreiben','A2',22],['pluspunkt-a2','Einstufungstest Pluspunkt Deutsch A2','A2',40],['pluspunkt-b1','Einstufungstest Pluspunkt Deutsch B1','B1',40],['a1-reading-grammar','Deutsch A1 \u2013 Lesen & Grammatik','A1',84]];
+function fallbackEx(f){var qs=[];for(var k=1;k<=f[3];k++)qs.push({n:k,type:'mc',passage:'',text:'Frage '+k,options:['a','b','c'],correct:0});return{id:f[0],title:f[1],level:f[2],desc:'',active:true,levels:[[null,f[2]]],questions:qs}}
 async function load(){
-  const cat=await (await fetch('exams/catalog.json')).json();catalog=cat.exams;
-  const saved=JSON.parse(localStorage.getItem(LS)||'null');
-  if(saved){EX=saved}else{
-    EX=[];
-    for(const c of catalog){try{const j=await (await fetch('exams/'+c.id+'.json')).json();
-      const qs=(j.questions||[]).map(q=>({n:q.n,type:q.type||'mc',passage:q.passage||'',text:q.text,options:q.options||[],correct:0}));
-      EX.push({id:c.id,title:c.title,level:c.level,desc:c.desc,active:true,levels:j.levels||[[null,c.level]],questions:qs});}catch(e){}}
+  $('view').innerHTML='<div class="empty">\u062c\u0627\u0631\u064a \u0627\u0644\u062a\u062d\u0645\u064a\u0644...</div>';nav();
+  var saved=null;try{saved=JSON.parse(localStorage.getItem(LS)||'null')}catch(e){}
+  if(saved&&saved.length){EX=saved}else{
+    EX=FALLBACK.map(fallbackEx);gen();render();
+    try{
+      var cat=await fetchT('exams/catalog.json',8000);catalog=cat.exams;var out=[];
+      for(var c of catalog){
+        try{var j=await fetchT('exams/'+c.id+'.json',12000);
+          out.push({id:c.id,title:c.title,level:c.level,desc:c.desc,active:true,levels:j.levels||[[null,c.level]],questions:(j.questions||[]).map(function(q){return{n:q.n,type:q.type||'mc',passage:q.passage||'',text:q.text,options:q.options||[],correct:0}})});
+        }catch(e){out.push(EX.find(function(x){return x.id===c.id})||fallbackEx([c.id,c.title,c.level,10]))}
+      }
+      if(out.length){EX=out;gen();render()}
+    }catch(e){}
+    return;
   }
   gen();render();
 }
@@ -76,7 +87,7 @@ function gen(){
       const r=R();const status=r<0.12?'none':r<0.2?'live':'done';
       if(status==='none'&&ei>2)return;
       const ab=0.35+R()*0.6;let sc=0;const ans=[];
-      graded.forEach((q,i)=>{const p=Math.min(.97,Math.max(.05,e._diff[i]*0.55+ab*0.5));const ok=R()<p;if(ok){sc++;ans.push(q._c??0)}else{ans.push(1+Math.floor(R()*Math.max(1,q.options.length-1)))}});
+      graded.forEach((q,i)=>{const p=Math.min(.97,Math.max(.05,e._diff[i]*0.55+ab*0.5));const ok=R()<p;if(ok){sc++;ans.push(0)}else{ans.push(1+Math.floor(R()*Math.max(1,q.options.length-1)))}});
       const hh=9+Math.floor(R()*9),mm=Math.floor(R()*60);
       const auto=status==='done'&&R()<0.08;
       RES.push({ex:e.id,sid:s.id,name:s.name,status,score:status==='done'?sc:null,of:N,level:status==='done'?lvl(e,sc):'',time:status==='none'?'':String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0'),copy:Math.floor(R()*R()*6),left:Math.floor(R()*R()*5),auto,day:'0'+(1+Math.floor(R()*2))+'/12'});
@@ -141,7 +152,7 @@ function vQs(){
 }
 function vRs(){
   let d=RES.filter(r=>r.status!=='none'&&(rExam==='all'||r.ex===rExam)&&(!rQ||r.name.includes(rQ)));
-  d.sort((a,b)=>{const x=a[sortK]??-1,y=b[sortK]??-1;return (x>y?1:x<y?-1:0)*sortD});
+  d.sort((a,b)=>{const x=a[sortK]==null?-1:a[sortK],y=b[sortK]==null?-1:b[sortK];return (x>y?1:x<y?-1:0)*sortD});
   const th=(k,t)=>'<th onclick="sortK=\''+k+'\';sortD=-sortD;render()">'+t+(sortK===k?(sortD>0?' ▲':' ▼'):'')+'</th>';
   return '<div class="row"><select onchange="rExam=this.value;render()" style="direction:ltr"><option value="all">كل الامتحانات</option>'+EX.map(x=>'<option value="'+x.id+'"'+(x.id===rExam?' selected':'')+'>'+x.title+'</option>').join('')+'</select><input placeholder="ابحث باسم الطالب" value="'+esc(rQ)+'" onchange="rQ=this.value;render()"><button class="btn g s" onclick="csv()">تحميل CSV</button></div>'+
   '<div class="card"><div class="tw"><table><tr>'+th('name','الطالب')+'<th>الامتحان</th>'+th('score','الدرجة')+'<th>النسبة</th>'+th('level','المستوى')+th('time','وقت التسليم')+th('copy','محاولات نسخ')+th('left','خروج من الصفحة')+'<th>الحالة</th></tr>'+
